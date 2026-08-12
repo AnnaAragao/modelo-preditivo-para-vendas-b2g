@@ -1,0 +1,19 @@
+# Caches do Python e Jupyter Notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Ambientes Virtuais
+venv/
+.venv/
+env/
+
+# Arquivos de Dados Brutos/Pesados
+data/raw/*.json
+data/raw/*.csv
+*.log
+
+# Sistema Operacional e Chaves
+.env
+.DS_Store
+Thumbs.db
